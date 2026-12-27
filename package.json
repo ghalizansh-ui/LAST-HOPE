@@ -1,0 +1,17 @@
+{
+ "name": "last-hope",
+ "version": "1.0.0",
+ "private": true,
+ "scripts": {
+  "setup": "node setup.mjs"
+ },
+ "dependencies": {
+  "@capacitor/core": "^6.0.0",
+  "@capacitor/android": "^6.0.0",
+  "@capacitor/preferences": "^6.0.0",
+  "three": "0.128.0"
+ },
+ "devDependencies": {
+  "@capacitor/cli": "^6.0.0"
+ }
+}
